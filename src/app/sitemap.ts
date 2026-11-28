@@ -15,6 +15,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${siteUrl}/writing/rci-zero-leakage-evaluation`,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
       url: `${siteUrl}/projects/salesmindai`,
       changeFrequency: "monthly",
       priority: 0.85,

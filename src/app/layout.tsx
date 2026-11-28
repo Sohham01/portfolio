@@ -36,9 +36,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Sohham Choudhary: Data, AI & Software Portfolio",
+  title: "Sohham Choudhary: Aspiring AI Engineer · Data, AI & Software",
   description:
-    "Personal portfolio of Sohham Choudhary, Data Science and AI student at IIM Sambalpur building applied NLP pipelines, full-stack AI tools, and interactive analytics.",
+    "Personal portfolio of Sohham Choudhary — Aspiring AI Engineer and Data Science & AI student at IIM Sambalpur, looking for opportunities in software, data, and AI/ML internships.",
   metadataBase: new URL("https://sohhamchoudhary.dev"),
   keywords: [
     "Sohham Choudhary",

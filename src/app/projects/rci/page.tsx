@@ -80,13 +80,20 @@ export default function RciCaseStudyPage() {
 
                 <a
                   className="btn btn--glass"
-                  href="https://github.com/Sohham01/AI_Project"
+                  href="https://github.com/Sohham01/RCI"
                   target="_blank"
                   rel="noreferrer"
                 >
                   <Github size={15} aria-hidden="true" />
                   <span>Source on GitHub</span>
                 </a>
+
+                <Link
+                  className="btn btn--glass"
+                  href="/writing/rci-zero-leakage-evaluation"
+                >
+                  <span>Read technical article</span>
+                </Link>
               </div>
             </div>
 

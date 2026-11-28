@@ -75,15 +75,15 @@ export interface ToolGroup {
 export const PROFILE = {
   name: "Sohham Choudhary",
   monogram: "SC",
-  role: "Data Science & AI Undergrad",
+  role: "Aspiring AI Engineer",
   institution: "IIM Sambalpur",
   degree: "B.S. in Data Science and Artificial Intelligence",
   period: "2025 to 2029",
   location: "Sambalpur, Odisha, India",
-  availability: "Open to 2026 software, data, and ML internships",
+  availability: "Aspiring AI Engineer · Looking for Software, Data & AI/ML internships",
   heroHeadline: "I build with Data, AI & Software.",
   heroBio:
-    "I'm Sohham Choudhary, a Data Science & AI student at IIM Sambalpur. I like turning messy questions into clear analytical tools, leak-free ML pipelines, and full-stack interfaces people actually enjoy using.",
+    "I'm Sohham Choudhary, an aspiring AI engineer and Data Science & AI student at IIM Sambalpur, looking for opportunities in software, data, and AI/ML internships. I turn messy questions into clear analytical tools, leak-free ML pipelines, and full-stack interfaces people enjoy using.",
   aboutHeading: "Curious by default. Useful on purpose.",
   aboutIntro:
     "I enjoy the middle layer between an open-ended question and a working system: understanding the structure, testing the trade-offs, and shaping the details that make software feel clear.",
@@ -182,7 +182,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
     caseStudyHref: "/projects/rci",
     liveUrl: "https://rci-ten.vercel.app/app/",
     liveLabel: "Open live studio",
-    githubUrl: "https://github.com/Sohham01/AI_Project",
+    githubUrl: "https://github.com/Sohham01/RCI",
     stack: ["Python", "PyTorch", "MuRIL-DAPT", "XLM-RoBERTa", "BERTopic", "FastAPI", "PostgreSQL", "Docker"],
     highlights: [
       { value: "64.62%", label: "5-task Macro F1 (frozen test)" },
@@ -341,7 +341,7 @@ export const CATALOG_PROJECTS: CatalogProject[] = [
     liveUrl: "https://rci-ten.vercel.app/app/",
     liveLabel: "Live studio",
     caseStudyHref: "/projects/rci",
-    githubUrl: "https://github.com/Sohham01/AI_Project",
+    githubUrl: "https://github.com/Sohham01/RCI",
     featuredFlagship: true,
   },
   {

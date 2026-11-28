@@ -25,16 +25,12 @@ export function SiteFooter({ home = true }: { home?: boolean }) {
         </div>
 
         <div className="footer-col">
-          <p className="footer-col__head">Case studies</p>
+          <p className="footer-col__head">Case studies &amp; writing</p>
           <ul>
             <li><Link href="/projects/rci">Reddit Community Intelligence</Link></li>
+            <li><Link href="/writing/rci-zero-leakage-evaluation">RCI zero-leakage article</Link></li>
             <li><Link href="/projects/salesmindai">SalesMindAI</Link></li>
             <li><Link href="/projects/salesmindai/demo">SalesMindAI demo</Link></li>
-            <li>
-              <a href="https://f1-analysis-proj.streamlit.app/" target="_blank" rel="noreferrer">
-                Formula 1 Analytics Hub
-              </a>
-            </li>
           </ul>
         </div>
 
