@@ -1,0 +1,105 @@
+:root {
+  /* Dusk slate canvas */
+  --color-paper: oklch(15.5% 0.017 268);
+  --color-paper-2: oklch(19.5% 0.019 268);
+  --color-paper-3: oklch(24% 0.021 268);
+
+  /* Ink on dusk slate */
+  --color-ink: oklch(96.5% 0.006 75);
+  --color-ink-2: oklch(85% 0.012 262);
+  --color-muted: oklch(71% 0.016 262);
+  --color-rule: oklch(31% 0.018 266);
+  --color-rule-soft: oklch(26% 0.016 266);
+  --color-light: oklch(98.5% 0.004 75);
+  --color-shade: oklch(9% 0.022 268);
+
+  /* Dusk signals: periwinkle primary + warm apricot highlight + twilight rose & sage */
+  --color-accent: oklch(78% 0.105 274);
+  --color-accent-hi: oklch(85% 0.088 274);
+  --color-accent-deep: oklch(44% 0.125 274);
+  --color-accent-ink: oklch(17% 0.032 274);
+  --color-accent-soft: oklch(26% 0.042 274);
+  --color-focus: oklch(82% 0.105 274);
+
+  --color-apricot: oklch(83% 0.105 60);
+  --color-apricot-deep: oklch(48% 0.115 55);
+  --color-dusk-rose: oklch(70% 0.11 335);
+  --color-sage: oklch(81% 0.082 160);
+
+  /* Warm bone editorial band (Dusk daylight well) */
+  --color-well: oklch(95.5% 0.009 75);
+  --color-well-2: oklch(91.5% 0.012 75);
+  --color-well-card: oklch(99% 0.004 75);
+  --color-well-ink: oklch(18% 0.016 268);
+  --color-well-ink-2: oklch(30% 0.016 268);
+  --color-well-muted: oklch(44% 0.018 266);
+  --color-well-rule: oklch(84% 0.012 75);
+
+  /* Liquid glass material */
+  --glass: oklch(21.5% 0.022 268 / 0.54);
+  --glass-strong: oklch(18.5% 0.022 268 / 0.72);
+  --glass-nav: oklch(17.5% 0.02 268 / 0.68);
+  --glass-chip: oklch(98% 0.004 75 / 0.06);
+  --glass-chip-hover: oklch(98% 0.004 75 / 0.11);
+  --glass-blur: 24px;
+  --glass-rim: inset 0 1px 0 oklch(99% 0.004 75 / 0.16),
+    inset 0 -1px 0 oklch(99% 0.004 75 / 0.04),
+    inset 0 0 0 1px oklch(99% 0.004 75 / 0.09);
+  --glass-rim-soft: inset 0 1px 0 oklch(99% 0.004 75 / 0.11),
+    inset 0 0 0 1px oklch(99% 0.004 75 / 0.07);
+  --shadow-glass: 0 28px 64px -24px oklch(7% 0.025 268 / 0.74);
+  --shadow-soft: 0 18px 40px -20px oklch(7% 0.025 268 / 0.45);
+  --shadow-well: 0 16px 36px -22px oklch(22% 0.02 268 / 0.14);
+
+  /* Typography */
+  --font-display: var(--font-wix-display), "Wix Madefor Display", ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-wix-text), "Wix Madefor Text", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.03125rem;
+  --text-lg: 1.1875rem;
+  --text-title: clamp(1.375rem, 1.15rem + 0.7vw, 1.875rem);
+  --text-section: clamp(2.125rem, 1.6rem + 1.85vw, 3.25rem);
+  --text-display: clamp(2.75rem, 1.95rem + 2.8vw, 4.75rem);
+
+  --tracking-display: -0.026em;
+  --tracking-title: -0.018em;
+
+  /* Spacing scale */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.25rem;
+  --space-2xl: 3.5rem;
+  --space-3xl: 5.5rem;
+  --section-gap: clamp(4.75rem, 3.5rem + 3.6vw, 7.25rem);
+
+  /* Radii & borders */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+
+  /* Layout */
+  --container-max: 1280px;
+  --gutter: clamp(1.125rem, 0.75rem + 1.8vw, 2.5rem);
+  --nav-height: 76px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-med: 280ms;
+  --dur-slow: 520ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-sticky-nav: 40;
+  --z-modal: 80;
+  --z-toast: 100;
+}

@@ -1,199 +1,208 @@
-"use client";
-
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
-import { SalesMindAIPreview } from "@/components/SalesMindAIPreview";
+import { ArrowLeft, ArrowUpRight, Github } from "lucide-react";
+import GlareHover from "@/components/reactbits/GlareHover";
+import Magnet from "@/components/reactbits/Magnet";
+import SpotlightCard from "@/components/reactbits/SpotlightCard";
+import { MetricFigure } from "@/components/MetricFigure";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
+import { VantaDuskFog } from "@/components/VantaDuskFog";
+import { SALESMIND_LAYERS, SALESMIND_METRICS } from "@/data/portfolio";
 
-export default function SalesMindAICaseStudy() {
-  const featureBullets = [
-    "customer management",
-    "task & activity tracking",
-    "AI lead scoring",
-    "analytics dashboard",
-    "follow-up email generation",
-    "data import/export",
-  ];
-
-  const archNodes = [
-    { title: "React", subtitle: "UI & State" },
-    { title: "FastAPI", subtitle: "REST API & Auth" },
-    { title: "PostgreSQL", subtitle: "Relational DB" },
-    { title: "AI Providers", subtitle: "LLM Fallback" },
-    { title: "Tailwind CSS", subtitle: "Design System" },
-  ];
-
+export default function SalesMindAICaseStudyPage() {
   return (
-    <div className="case-study-shell">
-      <div className="site-grain" aria-hidden="true" />
+    <>
+      <SiteHeader home={false} />
 
-      <header className="case-study-header">
-        <div className="page-frame case-study-header-inner">
-          <Link className="brand" href="/" aria-label="Sohham Choudhary home">
-            <span className="brand-mark">SC</span>
-            <span className="brand-copy">
-              <strong>Sohham Choudhary</strong>
-              <small>Data · AI · Software</small>
-            </span>
-          </Link>
+      <main id="main-content" className="case-main">
+        <section className="case-hero">
+          <div className="dusk-mesh dusk-mesh--sub" aria-hidden="true" />
+          <VantaDuskFog lens="software" subtle />
+          <div className="dusk-scrim" aria-hidden="true" />
 
-          <span className="case-study-header-meta">Work / 01</span>
+          <div className="container case-hero__grid">
+            <div className="case-hero__copy">
+              <Link className="back-link" href="/#flagships" data-hero-stagger>
+                <ArrowLeft size={15} aria-hidden="true" />
+                <span>Back to portfolio</span>
+              </Link>
 
-          <Link className="case-study-back" href="/">
-            <ArrowLeft size={15} />
-            <span>Back to portfolio</span>
-          </Link>
-        </div>
-      </header>
+              <h1 data-hero-stagger>SalesMindAI</h1>
 
-      <main className="case-study-main">
-        <section className="case-study-hero">
-          <div className="page-frame">
-            <div className="section-kicker case-study-kicker">
-              <span className="section-kicker-index">01</span>
-              <span>/</span>
-              <span>Featured system / case study</span>
-            </div>
+              <p className="case-hero__lead" data-hero-stagger>
+                Full-stack AI CRM centralizing customer pipelines, tasks, analytics, and resilient multi-provider sales intelligence.
+              </p>
 
-            <div className="case-study-hero-grid">
-              <div className="case-study-copy">
-                <span className="case-study-status">
-                  <span className="status-dot" aria-hidden="true" />
-                  Live build
-                </span>
+              <p className="case-hero__body" data-hero-stagger>
+                Built with React 19, Material UI, FastAPI, and Neon PostgreSQL so small sales teams get instant pipeline clarity, automated lead scoring, and dependable AI assistance without vendor lock-in.
+              </p>
 
-                <h1>
-                  SalesMind
-                  <br />
-                  <em>AI</em>
-                </h1>
+              <div className="case-hero__actions" data-hero-stagger>
+                <Magnet padding={36} magnetStrength={4.5} maxOffset={8} scale={1.015}>
+                  <Link className="btn btn--primary" href="/projects/salesmindai/demo">
+                    <span>Open live demo</span>
+                    <ArrowUpRight size={16} aria-hidden="true" />
+                  </Link>
+                </Magnet>
 
-                <p className="case-study-tagline">AI-powered CRM</p>
-                <p className="case-study-description">
-                  A full-stack CRM that centralizes customer data, automates workflows and
-                  provides AI-powered insights to help teams sell smarter.
-                </p>
-
-                <div className="case-study-features">
-                  {featureBullets.map((bullet) => (
-                    <div className="case-study-feature" key={bullet}>
-                      <CheckCircle2 size={14} />
-                      <span>{bullet}</span>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="case-study-actions">
-                  <a className="button button-dark" href="/projects/salesmindai/demo">
-                    Live demo <ArrowRight size={16} />
-                  </a>
-                  <a
-                    className="button button-outline"
-                    href="https://github.com/Sohham01/SalesMindAI"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    GitHub <ArrowRight size={16} />
-                  </a>
-                </div>
-
-                <Link className="case-study-demo-link" href="/projects/salesmindai/demo">
-                  Demo access available <ArrowRight size={14} />
-                </Link>
+                <a
+                  className="btn btn--glass"
+                  href="https://github.com/Sohham01/SalesMindAI"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <Github size={15} aria-hidden="true" />
+                  <span>Source on GitHub</span>
+                </a>
               </div>
-
-              <SalesMindAIPreview />
             </div>
+
+            <figure className="flagship-frame" data-hero-stagger>
+              <GlareHover
+                width="100%"
+                height="auto"
+                borderRadius="16px"
+                borderColor="rgba(246, 244, 240, 0.12)"
+                glareColor="#f6bc85"
+                glareOpacity={0.22}
+                variant="sheen"
+                rimGlint
+                className="flagship-glare"
+              >
+                <div className="flagship-frame__img-wrap">
+                  <Image
+                    src="/screens/salesmind-charts.png"
+                    alt="SalesMindAI analytics view displaying task completion, lead sources, and stage conversion funnel"
+                    width={1440}
+                    height={900}
+                    priority
+                    sizes="(max-width: 960px) 100vw, 52vw"
+                  />
+                </div>
+              </GlareHover>
+              <figcaption className="flagship-frame__caption">
+                <span>Conversion funnel, lead source distribution, and task completion telemetry across 750 sample accounts.</span>
+              </figcaption>
+            </figure>
           </div>
         </section>
 
-        <section className="case-study-section">
-          <div className="page-frame">
-            <div className="case-study-context-grid">
-              <article className="case-study-context-card">
-                <span>The problem</span>
-                <p>
-                  Sales information is often fragmented across customers, tasks, notes and
-                  activities, making it hard to get a clear picture and take action.
-                </p>
-              </article>
-
-              <article className="case-study-context-card">
-                <span>The approach</span>
-                <p>
-                  Build a centralized CRM with analytics and AI-assisted workflows to help teams
-                  focus on what matters most.
-                </p>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section className="case-study-section case-study-architecture-section">
-          <div className="page-frame">
-            <div className="case-study-section-heading">
-              <div className="section-kicker">
-                <span className="section-kicker-index">02</span>
-                <span>/</span>
-                <span>Architecture</span>
-              </div>
-              <p>Five layers from interface to model provider.</p>
+        <section className="case-band">
+          <div className="container">
+            <div className="section-head" data-reveal>
+              <h2>Codebase and API footprint</h2>
+              <p className="section-lead">
+                Verified figures directly from the deployed repository, database schema, and FastAPI surface.
+              </p>
             </div>
 
-            <div className="case-study-architecture">
-              {archNodes.map((node, index) => (
-                <div className="case-study-architecture-node" key={node.title}>
-                  <div>
-                    <strong>{node.title}</strong>
-                    <span>{node.subtitle}</span>
-                  </div>
-                  {index < archNodes.length - 1 && <ArrowRight size={16} />}
+            <dl className="case-kpi-grid" data-reveal-group>
+              {SALESMIND_METRICS.map((item) => (
+                <div key={item.label} className="case-kpi" data-reveal-item>
+                  <dd><MetricFigure value={item.value} /></dd>
+                  <dt>{item.label}</dt>
                 </div>
               ))}
+            </dl>
+          </div>
+        </section>
+
+        <section className="case-band">
+          <div className="container">
+            <div className="section-head" data-reveal>
+              <h2>React, FastAPI, Neon and four LLMs</h2>
+              <p className="section-lead">
+                Request flow from the React 19 interface through FastAPI and Neon PostgreSQL, protected by sequential multi-provider LLM fallback.
+              </p>
             </div>
 
-            <div className="case-study-engineering">
-              <div className="case-study-engineering-heading">
-                <div className="section-kicker">
-                  <span className="section-kicker-index">03</span>
-                  <span>/</span>
-                  <span>Build notes</span>
+            <div className="arch-cards" data-reveal-group>
+              {SALESMIND_LAYERS.map((layer) => (
+                <SpotlightCard
+                  key={layer.title}
+                  spotlightColor="rgba(246, 188, 133, 0.2)"
+                  intensity={0.2}
+                  spotlightSize={220}
+                  borderGlow={0.48}
+                  theme="dark"
+                  className="arch-card"
+                  data-reveal-item
+                >
+                  <h3>{layer.title}</h3>
+                  <p>{layer.detail}</p>
+                  <p className="arch-card__spec">{layer.deployment}</p>
+                </SpotlightCard>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="case-band">
+          <div className="container">
+            <div className="section-head" data-reveal>
+              <h2>AI insights right inside customer records</h2>
+              <p className="section-lead">
+                Deterministic lead scoring runs automatically on every record update, paired with on-demand LLM health analysis and tailored email drafting.
+              </p>
+            </div>
+
+            <div className="case-gallery">
+              <figure className="flagship-frame" data-media-reveal>
+                <div className="flagship-frame__img-wrap">
+                  <Image
+                    src="/screens/salesmind-ai.png"
+                    alt="SalesMindAI customer drawer offering lead scoring, customer health checks, next-action suggestions, and follow-up email drafting"
+                    width={1440}
+                    height={900}
+                    priority
+                    sizes="(max-width: 960px) 100vw, 48vw"
+                  />
                 </div>
-                <p>Implementation details from the project repository.</p>
-              </div>
+                <figcaption className="flagship-frame__caption">
+                  <span>Customer AI drawer exposing lead score, health analysis, next action, and tailored outreach drafting.</span>
+                </figcaption>
+              </figure>
 
-              <div className="case-study-engineering-grid">
-                <article>
-                  <span>Backend</span>
-                  <strong>FastAPI + SQLAlchemy + Pydantic</strong>
-                  <p>25+ REST endpoints across authentication, customers, tasks, notes, analytics and AI workflows.</p>
-                </article>
-                <article>
-                  <span>Data layer</span>
-                  <strong>PostgreSQL + Alembic</strong>
-                  <p>Six SQLAlchemy models with migrations applied automatically during startup.</p>
-                </article>
-                <article>
-                  <span>AI routing</span>
-                  <strong>Four-provider fallback chain</strong>
-                  <p>Groq, OpenRouter, Cerebras and Gemini can be tried in sequence when automatic routing is enabled.</p>
-                </article>
-                <article>
-                  <span>Security + deployment</span>
-                  <strong>JWT auth · Vercel + Render</strong>
-                  <p>Access and refresh tokens, login rate limiting, CORS controls and separate frontend/backend deployment.</p>
-                </article>
-              </div>
+              <figure className="flagship-frame" data-media-reveal>
+                <div className="flagship-frame__img-wrap">
+                  <Image
+                    src="/screens/salesmind-tasks.png"
+                    alt="SalesMindAI task workspace organizing calls, emails, meetings, and priorities"
+                    width={1440}
+                    height={900}
+                    priority
+                    sizes="(max-width: 960px) 100vw, 48vw"
+                  />
+                </div>
+                <figcaption className="flagship-frame__caption">
+                  <span>Task board linking follow-up calls, meetings, and emails directly to customer pipeline stages.</span>
+                </figcaption>
+              </figure>
             </div>
 
-            <div className="case-study-bottomline">
-              <span>SalesMindAI / 001</span>
-              <Link href="/">
-                Back to selected work <ArrowLeft size={14} />
-              </Link>
+            <div className="case-callout" data-reveal>
+              <div className="case-callout__copy">
+                <h3>Try the pre-seeded workspace</h3>
+                <p>
+                  Sign in with the public demo credentials to explore 750 synthetic customer records, interactive charts, task workflows, and live AI recommendations.
+                </p>
+              </div>
+              <div className="case-callout__actions">
+                <Link className="btn btn--glass" href="/projects/salesmindai/demo">
+                  <span>Get demo credentials</span>
+                  <ArrowUpRight size={15} aria-hidden="true" />
+                </Link>
+                <Link className="btn btn--glass" href="/projects/rci">
+                  <span>Next: RCI case study</span>
+                </Link>
+              </div>
             </div>
           </div>
         </section>
       </main>
-    </div>
+
+      <SiteFooter home={false} />
+    </>
   );
 }

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="duskBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191d2b" />
+      <stop offset="65%" stop-color="#11141f" />
+      <stop offset="100%" stop-color="#221b27" />
+    </linearGradient>
+    <linearGradient id="duskRim" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a7b4ff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#f6bc85" stop-opacity="0.5" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#duskBg)" stroke="url(#duskRim)" stroke-width="2" />
+  <text
+    x="32"
+    y="39"
+    text-anchor="middle"
+    fill="#f6f4f0"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="23"
+    font-weight="600"
+    letter-spacing="-0.04em"
+  >
+    SC
+  </text>
+</svg>

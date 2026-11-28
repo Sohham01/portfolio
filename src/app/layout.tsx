@@ -1,44 +1,78 @@
-import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import {
+  JetBrains_Mono,
+  Wix_Madefor_Display,
+  Wix_Madefor_Text,
+} from "next/font/google";
+import { CinematicMotion } from "@/components/CinematicMotion";
+import { SmoothScrollProvider } from "@/components/SmoothScrollProvider";
 import "./globals.css";
 
-const inter = Inter({
+const wixDisplay = Wix_Madefor_Display({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-wix-display",
   display: "swap",
+  adjustFontFallback: false,
+});
+
+const wixText = Wix_Madefor_Text({
+  subsets: ["latin"],
+  variable: "--font-wix-text",
+  display: "swap",
+  adjustFontFallback: false,
 });
 
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
-  variable: "--font-mono",
+  variable: "--font-jetbrains",
   display: "swap",
+  adjustFontFallback: false,
 });
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#0f121b",
+};
+
 export const metadata: Metadata = {
-  title: "Sohham Choudhary — Building useful intelligence",
+  title: "Sohham Choudhary: Data, AI & Software Portfolio",
   description:
-    "Sohham Choudhary is a Data Science & AI student building useful products across data, machine learning, software engineering and technical product development.",
+    "Personal portfolio of Sohham Choudhary, Data Science and AI student at IIM Sambalpur building applied NLP pipelines, full-stack AI tools, and interactive analytics.",
   metadataBase: new URL("https://sohhamchoudhary.dev"),
   keywords: [
     "Sohham Choudhary",
     "Data Science",
     "Artificial Intelligence",
     "IIM Sambalpur",
-    "Software Engineering",
+    "Reddit Community Intelligence",
     "SalesMindAI",
     "Machine Learning",
-    "Python",
-    "React",
-    "FastAPI",
+    "Full-Stack Engineering",
   ],
   authors: [{ name: "Sohham Choudhary" }],
   openGraph: {
-    title: "Sohham Choudhary — Building useful intelligence",
+    title: "Sohham Choudhary: Data, AI & Software Portfolio",
     description:
-      "A portfolio of experiments, products and analytical tools built with data, AI and software.",
+      "Selected builds, interactive experiments, and production AI systems by Sohham Choudhary.",
     type: "website",
     locale: "en_US",
-    siteName: "Sohham Choudhary Portfolio",
+    siteName: "Sohham Choudhary",
+    images: [
+      {
+        url: "/screens/rci-studio.png",
+        width: 1440,
+        height: 900,
+        alt: "Reddit Community Intelligence Studio and SalesMindAI portfolio showcase",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sohham Choudhary: Data, AI & Software Portfolio",
+    description:
+      "Data Science and AI student at IIM Sambalpur building applied NLP systems and full-stack AI tools.",
+    images: ["/screens/rci-studio.png"],
   },
 };
 
@@ -48,9 +82,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable} scroll-smooth`}>
-      <body className="antialiased">
-        {children}
+    <html
+      lang="en"
+      className={`${wixDisplay.variable} ${wixText.variable} ${jetbrainsMono.variable}`}
+    >
+      <body>
+        <a className="skip-link" href="#main-content">
+          Skip to main content
+        </a>
+        <SmoothScrollProvider>
+          <CinematicMotion>{children}</CinematicMotion>
+        </SmoothScrollProvider>
       </body>
     </html>
   );
