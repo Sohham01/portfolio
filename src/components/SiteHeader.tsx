@@ -27,9 +27,13 @@ export function SiteHeader({ home = true }: { home?: boolean }) {
           width="100%"
           height={62}
           borderRadius={999}
-          refraction={false}
-          backgroundOpacity={0.72}
-          saturation={1.35}
+          brightness={26}
+          opacity={0.86}
+          blur={14}
+          backgroundOpacity={0.28}
+          saturation={1.6}
+          displace={0.5}
+          distortionScale={-140}
           className="glass-nav-surface"
         >
           <div className="glass-nav-inner">
